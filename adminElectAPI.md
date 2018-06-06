@@ -415,3 +415,44 @@ POST
 - 【2018-05-22】  
    新增批量删除车辆接口
 
+## 接口简介
+7.查询已备案车辆数量
+
+## 接口详情
+
+### 请求地址
+/i/electSysUserApp/findElectsNum
+
+### 请求类型
+GET
+
+### 请求参数
+| 参数名 | 类型 | 必填 | 描述 | 默认值 | 参考值 |
+| --- | :---: | :---: | --- | --- | --- |
+| token | String | 是 | token | - | f5e725c9eeb1b4fa659f4fefc5f4bc91db58f132 |
+
+### 返回正确JSON示例
+```javascript
+{
+    "success": true,
+    "code": 1001,
+    "message": "查询成功",
+    "data": 7
+}
+```
+### 返回错误JSON示例
+```javascript
+{
+    "success": false,
+    "code": 4001,
+    "message": "登录失效，请先登录"
+}
+```
+
+### 备注说明
+无
+
+### 修改日志
+- 【2018-06-06】  
+   新增查询已备案车辆数量接口
+
