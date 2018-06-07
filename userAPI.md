@@ -3,12 +3,11 @@
 >创建时间：2018-05-22
 
 ## 接口简介
-1.管理员登录接口
+1.个人登录接口
 
 ## 接口详情
-q
 ### 请求地址
-/i/SysUserApp/login
+/i/UserApp/login
 
 ### 请求类型
 POST
@@ -16,8 +15,8 @@ POST
 ### 请求参数
 | 参数名 | 类型 | 必填 | 描述 | 默认值 | 参考值 |
 | --- | :---: | :---: | --- | --- | --- |
-| sysUserName | String | 是 | 管理员账户 | - | root |
-| password | String | 是 | 管理员密码 | - | root |
+| appUserName | String | 是 | 个人用户账户 | - | user1 |
+| password | String | 是 | 个人用户密码 | - | 123 |
 
 ### 返回正确JSON示例
 ```javascript
@@ -25,7 +24,7 @@ POST
     "success": true,
     "code": 1001,
     "message": "登录成功",
-    "data": "752f83260d86de91af8d26aaf2c96e3d9d2a1a1d" //token
+    "data": "59af6adac8ea8c84b2bb1df61f13ffa34884c8bb"
 }
 ```
 ### 返回错误JSON示例
@@ -33,7 +32,7 @@ POST
 {
     "success": false,
     "code": 3001,
-    "message": "用户名和密码不能为空"
+    "message": "用户名密码错误"
 }
 ```
 
@@ -42,15 +41,15 @@ POST
 
 ### 修改日志
 - 【2018-05-22】  
-   新增管理员登录接口
+   新增个人用户登录接口
 
 ## 接口简介
-2.查询登录状态接口，返回用户信息
+2.查询登录状态接口，返回个人用户信息
 
 ## 接口详情
 
 ### 请求地址
-/i/SysUserApp/findSysUser
+/i/UserApp/findAppUser
 
 ### 请求类型
 GET
@@ -58,27 +57,20 @@ GET
 ### 请求参数
 | 参数名 | 类型 | 必填 | 描述 | 默认值 | 参考值 |
 | --- | :---: | :---: | --- | --- | --- |
-| token | String | 是 | token | - | 752f83260d86de91af8d26aaf2c96e3d9d2a1a1d |
+| token | String | 是 | token | - | 59af6adac8ea8c84b2bb1df61f13ffa34884c8bb |
 
 ### 返回正确JSON示例
 ```javascript
 {
     "success": true,
-    "code": 1,
+    "code": 1001,
     "message": "用户已登录",
     "data": {
-        "user_id": 11,
-        "user_name": "root",
-        "nickname": "change21321",
+        "user_id": 1,
+        "user_name": "user1",
         "password": "********",
-        "opt_power": 1,
-        "menu_power": "console;traceSearch;location;electManage;electRecord;blackManage;alarmTrack;electAdd;electDelete;electExport;electEdit;blackAdd;blackDelete;blackEdit;alarmDelete;stationManageWhole;stationManage;stationDeviceManage;stationAdd;stationDelete;stationDeviceDelete;stationDeviceUpdate;specialAreaManage;limitAreaManage;sensitiveAreaManage;AreaAlarmManage;limitAlarmManage;sensitiveAlarmManage;dataAnalysis;userManage;userAdd;userDelete;userEdit",
-        "area_power": "-1",
-        "pro_power": "-1",
-        "city_power": "-1",
-        "login_time": "May 22, 2018 8:28:49 PM",
-        "create_time": "May 6, 2018 11:19:14 AM",
-        "user_tel": "111111112321"
+        "user_tele": "18616527189",
+        "login_time": "Jun 7, 2018 11:55:39 AM"
     }
 }
 ```
@@ -96,10 +88,10 @@ GET
 
 ### 修改日志
 - 【2018-05-22】  
-   新增查询用户状态接口
+   新增查询个人用户状态接口
 
 ## 接口简介
-3.管理员注销接口
+3.个人用户注销接口
 
 ## 接口详情
 
@@ -112,7 +104,7 @@ POST
 ### 请求参数
 | 参数名 | 类型 | 必填 | 描述 | 默认值 | 参考值 |
 | --- | :---: | :---: | --- | --- | --- |
-| token | String | 是 | token | - | 752f83260d86de91af8d26aaf2c96e3d9d2a1a1d |
+| token | String | 是 | token | - | 59af6adac8ea8c84b2bb1df61f13ffa34884c8bb |
 
 
 ### 返回正确JSON示例
@@ -137,15 +129,15 @@ POST
 
 ### 修改日志
 - 【2018-05-22】  
-   新增管理员注销接口
+   新增个人用户注销接口
   
 ## 接口简介
-4.管理员修改密码接口
+4.个人用户修改密码接口
 
 ## 接口详情
 
 ### 请求地址
-/i/SysUserApp/changePwd
+/i/UserApp/changePwd
 
 ### 请求类型
 POST
@@ -153,9 +145,9 @@ POST
 ### 请求参数
 | 参数名 | 类型 | 必填 | 描述 | 默认值 | 参考值 |
 | --- | :---: | :---: | --- | --- | --- |
-| sysUserID | Integer | 是 | 管理员id | - | 11 |
-| password | String | 是 | 修改之后的管理员密码 | - | root123 |
-| token | String | 是 | token | - | 752f83260d86de91af8d26aaf2c96e3d9d2a1a1d |
+| appUserID | Integer | 是 | 个人用户id | - | 1 |
+| password | String | 是 | 修改之后的个人用户密码 | - | 1234 |
+| token | String | 是 | token | - | 59af6adac8ea8c84b2bb1df61f13ffa34884c8bb |
 
 ### 返回正确JSON示例
 ```javascript
@@ -179,4 +171,4 @@ POST
 
 ### 修改日志
 - 【2018-05-22】  
-   新增管理员修改密码接口
+   新增个人用户修改密码接口

@@ -234,7 +234,7 @@ POST
 ## 接口详情
 
 ### 请求地址
-/i/SysUserApp/findElectList
+/i/electSysUserApp/findElectList
 
 ### 请求类型
 POST
@@ -339,7 +339,7 @@ POST
 ## 接口详情
 
 ### 请求地址
-/i/SysUserApp/deleteElectByID
+/i/electSysUserApp/deleteElectByID
 
 ### 请求类型
 POST
@@ -380,7 +380,7 @@ POST
 ## 接口详情
 
 ### 请求地址
-/i/SysUserApp/deleteElectByIDs
+/i/electSysUserApp/deleteElectByIDs
 
 ### 请求类型
 POST
