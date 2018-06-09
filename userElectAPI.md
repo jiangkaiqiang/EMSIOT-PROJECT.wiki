@@ -127,101 +127,19 @@ GET
 ```
 
 ### 备注说明
-只需要拿到经纬度就可以
+只需要拿到经纬度，直接定位到该经纬度的位置就可以
 
 ### 修改日志
 - 【2018-05-22】  
    新增查询车辆位置接口
-   
+
 ## 接口简介
-5.删除车辆接口
+3.查询车辆轨迹
 
 ## 接口详情
 
 ### 请求地址
-/i/SysUserApp/deleteElectByID
-
-### 请求类型
-POST
-
-### 请求参数
-| 参数名 | 类型 | 必填 | 描述 | 默认值 | 参考值 |
-| --- | :---: | :---: | --- | --- | --- |
-| electID | Integer | 是 | 车辆id | - | 1065 |
-| token | String | 是 | token | - | 752f83260d86de91af8d26aaf2c96e3d9d2a1a1d |
-
-### 返回正确JSON示例
-```javascript
-{
-    "status": 1001,
-    "message": "删除成功",
-    "success": true
-}
-```
-### 返回错误JSON示例
-```javascript
-{
-    "success": false,
-    "code": 4001,
-    "message": "登录失效，请先登录"
-}
-```
-
-### 备注说明
-无
-
-### 修改日志
-- 【2018-05-22】  
-   新增删除车辆接口
-
-## 接口简介
-6.批量删除车辆接口
-
-## 接口详情
-
-### 请求地址
-/i/SysUserApp/deleteElectByIDs
-
-### 请求类型
-POST
-
-### 请求参数
-| 参数名 | 类型 | 必填 | 描述 | 默认值 | 参考值 |
-| --- | :---: | :---: | --- | --- | --- |
-| electIDs | Integer[] | 是 | 车辆ids | - | [1065,1064] |
-| token | String | 是 | token | - | 752f83260d86de91af8d26aaf2c96e3d9d2a1a1d |
-
-### 返回正确JSON示例
-```javascript
-{
-    "status": 1001,
-    "message": "删除成功",
-    "success": true
-}
-```
-### 返回错误JSON示例
-```javascript
-{
-    "success": false,
-    "code": 4001,
-    "message": "登录失效，请先登录"
-}
-```
-
-### 备注说明
-无
-
-### 修改日志
-- 【2018-05-22】  
-   新增批量删除车辆接口
-
-## 接口简介
-7.查询已备案车辆数量
-
-## 接口详情
-
-### 请求地址
-/i/electSysUserApp/findElectsNum
+/i/electUserApp/findElectTrace
 
 ### 请求类型
 GET
@@ -229,7 +147,88 @@ GET
 ### 请求参数
 | 参数名 | 类型 | 必填 | 描述 | 默认值 | 参考值 |
 | --- | :---: | :---: | --- | --- | --- |
-| token | String | 是 | token | - | f5e725c9eeb1b4fa659f4fefc5f4bc91db58f132 |
+| plateNum | String | 是 | 车牌号 | - | FMC2192 |
+| startTimeForTrace | String | 是 | 查询开始时间 | - | 2018-05-13 17:26:06 |
+| endTimeForTrace | String | 是 | 查询结束时间 | - | 2018-05-14 17:26:06 |
+| token | String | 是 | token | - | 53c8fe8339dfebda04882ef48b234311828b3fb3 |
+
+### 返回正确JSON示例
+```javascript
+ {
+    "success": true,
+    "code": 1001,
+    "message": "查询成功",
+    "data": [
+        {
+            "crossTime": "2018-05-13 17:26:08.0",
+            "station": {
+                "station_id": 1055,
+                "station_phy_num": 333333,
+                "station_name": "基站3",
+                "longitude": "116.003666",//经度
+                "latitude": "29.710713",//纬度
+                "station_type": "SP-RFS-336-391",
+                "station_status": 0,
+                "install_date": "2018-05-15 05:05:21.0",
+                "soft_version": "3",
+                "contact_person": "杜女士",
+                "contact_tele": "1851625612",
+                "stick_num": "123123",
+                "install_pic": "http://42.121.130.177:8080/data/picture/station/stationPic/electPic333333_1526203044990.jpg",
+                "station_address": "江西省,九江市,浔阳区, ,"
+            }
+        },
+        {
+            "crossTime": "2018-05-13 17:26:11.0",
+            "station": {
+                "station_id": 1053,
+                "station_phy_num": 111111,
+                "station_name": "基站",
+                "longitude": "117.101071",
+                "latitude": "36.656272",
+                "station_type": "SP-RFS-336-391",
+                "station_status": 0,
+                "install_date": "2018-05-16 05:05:54.0",
+                "soft_version": "1",
+                "contact_person": "姜先生",
+                "contact_tele": "19621652281",
+                "stick_num": "123123",
+                "install_pic": "http://42.121.130.177:8080/data/picture/station/stationPic/electPic111111_1526202773365.jpg",
+                "station_address": "山东省,济南市,历下区, 霞景路,"
+            }
+        },...
+```
+### 返回错误JSON示例
+```javascript
+{
+    "success": true,
+    "code": 2001,
+    "message": "未查询到该车辆的轨迹"
+}
+```
+
+### 备注说明
+暂时只需要拿到经纬度，将其连起来就可以
+
+### 修改日志
+- 【2018-05-22】  
+   新增查询车辆轨迹接口
+   
+## 接口简介
+4.查询该用户拥有的车辆
+
+## 接口详情
+
+### 请求地址
+/i/electUserApp/findMyElect
+
+### 请求类型
+GET
+
+### 请求参数
+| 参数名 | 类型 | 必填 | 描述 | 默认值 | 参考值 |
+| --- | :---: | :---: | --- | --- | --- |
+| token | String | 是 | token | - | 53c8fe8339dfebda04882ef48b234311828b3fb3 |
 
 ### 返回正确JSON示例
 ```javascript
@@ -237,7 +236,62 @@ GET
     "success": true,
     "code": 1001,
     "message": "查询成功",
-    "data": 7
+    "data": [
+        {
+            "elect_id": 1061,
+            "gua_card_num": 222222,
+            "plate_num": "FMC2191",
+            "ve_id_num": "1231C",
+            "elect_brand": "小米",
+            "buy_date": "2018-05-15",
+            "elect_color": "红色",
+            "motor_num": "21a",
+            "note": "sas",
+            "pro_id": 370000,
+            "city_id": 370100,
+            "area_id": 370101,
+            "elect_type": 3,
+            "insur_detail": 1,
+            "elect_pic": "http://42.121.130.177:8080/data/picture/elect/electPic/electPic222222_1526200729146.jpg",
+            "indentity_card_pic": "http://42.121.130.177:8080/data/picture/elect/indCardPic/indCardPic222222_1526200729255.jpg",
+            "record_pic": "http://42.121.130.177:8080/data/picture/elect/recordPic/recordPic222222_1526200729380.jpg",
+            "install_card_pic": "http://42.121.130.177:8080/data/picture/elect/installCardPic/installCardPic222222_1526200729536.jpg",
+            "owner_tele": "18512622322",
+            "owner_name": "沈女士",
+            "owner_address": "山东www",
+            "owner_id": "38121228891922",
+            "recorder_id": 11,
+            "recorder_time": "2018-05-13 16:38:49.0",
+            "elect_state": 2
+        },
+        {
+            "elect_id": 1060,
+            "gua_card_num": 111111,
+            "plate_num": "FMC2192",
+            "ve_id_num": "1231C",
+            "elect_brand": "小米",
+            "buy_date": "2018-05-15",
+            "elect_color": "红色",
+            "motor_num": "21a",
+            "note": "sas",
+            "pro_id": 360000,
+            "city_id": 360400,
+            "area_id": 360101,
+            "elect_type": 3,
+            "insur_detail": 1,
+            "elect_pic": "http://42.121.130.177:8080/data/picture/elect/electPic/electPic111111_1526200690224.jpg",
+            "indentity_card_pic": "http://42.121.130.177:8080/data/picture/elect/indCardPic/indCardPic111111_1526200690365.jpg",
+            "record_pic": "http://42.121.130.177:8080/data/picture/elect/recordPic/recordPic111111_1526200690505.jpg",
+            "install_card_pic": "http://42.121.130.177:8080/data/picture/elect/installCardPic/installCardPic111111_1526200690630.jpg",
+            "owner_tele": "18512622322",
+            "owner_name": "沈先生",
+            "owner_address": "江西www",
+            "owner_id": "38121228891922",
+            "recorder_id": 11,
+            "recorder_time": "2018-05-13 16:38:10.0",
+            "elect_state": 2
+        }
+    ]
 }
 ```
 ### 返回错误JSON示例
@@ -253,6 +307,115 @@ GET
 无
 
 ### 修改日志
-- 【2018-06-06】  
-   新增查询已备案车辆数量接口
+- 【2018-05-22】  
+   新增查询该用户拥有的车辆接口
+   
+   
+## 接口简介
+5.添加车辆报警
 
+## 接口详情
+
+### 请求地址
+/i/electUserApp/addElectAlarm
+
+### 请求类型
+POST
+
+### 请求参数
+| 参数名 | 类型 | 必填 | 描述 | 默认值 | 参考值 |
+| --- | :---: | :---: | --- | --- | --- |
+| plate_num | String | 是 | 车牌号 | - | FMC2192 |
+| case_occur_time | String | 否 | 案件发生时间 | - | 2018-05-13 17:26:06 |
+| case_address_type | String | 否 | 案件发生地址类型 | - | 商场 |
+| case_detail | String | 否 | 案件详情 | - | 车辆被盗 |
+| detail_address | String | 否 | 案件发生详细地址 | - | 山东省，济南市，历下区，193号 |
+| token | String | 是 | token | - | 53c8fe8339dfebda04882ef48b234311828b3fb3 |
+
+### 返回正确JSON示例
+```javascript
+ {
+    "success": true,
+    "code": 1001,
+    "message": "添加成功"
+}
+```
+### 返回错误JSON示例
+```javascript
+{
+    "status": 3001,
+    "message": "该车牌号不存在！",
+    "success": true
+}
+{
+    "status": 3001,
+    "message": "该车辆已经报警成功！",
+    "success": true
+}
+```
+
+### 备注说明
+无
+
+### 修改日志
+- 【2018-05-22】  
+   新增添加车辆报警接口
+   
+   
+## 接口简介
+6.查询该用户所有的报警信息
+
+## 接口详情
+
+### 请求地址
+/i/electUserApp/findMyAlarmElectsList
+
+### 请求类型
+GET
+
+### 请求参数
+| 参数名 | 类型 | 必填 | 描述 | 默认值 | 参考值 |
+| --- | :---: | :---: | --- | --- | --- |
+| token | String | 是 |token | - | bf0e32aceb5b16bd495ff1bc5c9a792077f45598 |
+
+### 返回正确JSON示例
+```javascript
+{
+    "success": true,
+    "code": 1001,
+    "message": "查询成功",
+    "data": [
+        {
+            "black_id": 124,
+            "plate_num": "FMC2192",
+            "case_occur_time": "May 13, 2018 12:00:00 AM",
+            "owner_tele": "18512622322",
+            "owner_name": "沈先生",
+            "pro_id": 360000,
+            "city_id": 360400,
+            "area_id": 360101,
+            "case_address": "江西省九江市市辖区",
+            "case_address_type": "车站",
+            "case_detail": "被盗",
+            "deal_status": 0,
+            "detail_address": "山东省，济南市，历下区，193号"
+        }
+    ]
+}
+```
+
+### 返回错误JSON示例
+```javascript
+{
+    "success": false,
+    "code": 4001,
+    "message": "登录失效，请先登录"
+}
+```
+### 备注说明
+无
+
+### 修改日志
+- 【2018-05-22】  
+   新增查询该用户所有的报警信息接口
+   
