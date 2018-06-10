@@ -180,3 +180,66 @@ POST
 ### 修改日志
 - 【2018-05-22】  
    新增管理员修改密码接口
+   
+## 接口简介
+5.查询所有管理员，For电动车筛选
+
+## 接口详情
+
+### 请求地址
+/i/SysUserApp/findAllUsers
+
+### 请求类型
+GET
+
+### 请求参数
+| 参数名 | 类型 | 必填 | 描述 | 默认值 | 参考值 |
+| --- | :---: | :---: | --- | --- | --- |
+| token | String | 是 | token | - | 009dba3aa9ec935021113f7efdb5ea4726a91158 |
+
+
+### 返回正确JSON示例
+```javascript
+{
+    "success": true,
+    "code": 1001,
+    "message": "查询成功",
+    "data": [
+        {
+            "user_id": 45,
+            "user_name": "kuiwen"
+        },
+        {
+            "user_id": 44,
+            "user_name": "changyi"
+        },
+        {
+            "user_id": 43,
+            "user_name": "qingdao"
+        },
+        {
+            "user_id": 42,
+            "user_name": "weifang"
+        },
+        {
+            "user_id": 40,
+            "user_name": "shandong"
+        }
+    ]
+}
+```
+### 返回错误JSON示例
+```javascript
+{
+    "success": false,
+    "code": 4001,
+    "message": "登录失效，请先登录"
+}
+```
+
+### 备注说明
+无
+
+### 修改日志
+- 【2018-05-22】  
+   新增查询所有管理员，For电动车筛选接口
