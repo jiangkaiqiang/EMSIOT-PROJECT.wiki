@@ -418,4 +418,45 @@ GET
 ### 修改日志
 - 【2018-05-22】  
    新增查询该用户所有的报警信息接口
-   
+
+## 接口简介
+7.删除、取消报警
+
+## 接口详情
+
+### 请求地址
+/i/electUserApp/deleteMyAlarmElect
+
+### 请求类型
+GET
+
+### 请求参数
+| 参数名 | 类型 | 必填 | 描述 | 默认值 | 参考值 |
+| --- | :---: | :---: | --- | --- | --- |
+| token | String | 是 |token | - | bf0e32aceb5b16bd495ff1bc5c9a792077f45598 |
+| blackID | Integer | 是 |报警id | - | 124 |
+
+### 返回正确JSON示例
+```javascript
+{
+    "success": true,
+    "code": 1001,
+    "message": "删除成功"
+}
+```
+
+### 返回错误JSON示例
+```javascript
+{
+    "success": false,
+    "code": 4001,
+    "message": "登录失效，请先登录"
+}
+```
+### 备注说明
+无
+
+### 修改日志
+- 【2018-07-14】  
+   新增删除、取消报警接口
+
