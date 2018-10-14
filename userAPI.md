@@ -172,3 +172,142 @@ POST
 ### 修改日志
 - 【2018-05-22】  
    新增个人用户修改密码接口
+   
+   
+## 接口简介
+5.获取短信验证码接口
+
+## 接口详情
+
+### 请求地址
+/i/UserApp/sendSignUpCode
+
+### 请求类型
+POST/GET
+
+### 请求参数
+| 参数名 | 类型 | 必填 | 描述 | 默认值 | 参考值 |
+| --- | :---: | :---: | --- | --- | --- |
+| telephone | String | 是 | 用户手机号 | - | 18516245109 |
+
+### 返回正确JSON示例
+```javascript
+{
+    "status": 1001,
+    "message": "验证码已发送，请查收！",
+    "success": true
+}
+```
+### 返回错误JSON示例
+```javascript
+{
+    "success": false,
+    "code": 3001,
+    "message": "请输入手机号"
+}
+```
+```javascript
+{
+    "success": false,
+    "code": 3001,
+    "message": "获取验证码失败"
+}
+```
+
+### 备注说明
+无
+
+### 修改日志
+- 【2018-10-14】  
+   新增个人用户发送手机验证码接口
+ 
+
+## 接口简介
+6.校验手机验证码
+
+## 接口详情
+
+### 请求地址
+/i/UserApp/verifySignUpCode
+
+### 请求类型
+POST/GET
+
+### 请求参数
+| 参数名 | 类型 | 必填 | 描述 | 默认值 | 参考值 |
+| --- | :---: | :---: | --- | --- | --- |
+| signUpCode | String | 是 | 获取到的手机验证码 | - | 28392 |
+
+### 返回正确JSON示例
+```javascript
+{
+    "status": 1001,
+    "message": "验证码验证成功",
+    "success": true
+}
+```
+### 返回错误JSON示例
+```javascript
+{
+    "success": false,
+    "code": 3001,
+    "message": "验证码输入错误"
+}
+```
+
+### 备注说明
+无
+
+### 修改日志
+- 【2018-10-14】  
+   新增个人用户手机验证码校验接口
+   
+
+## 接口简介
+7.个人用户注册
+
+## 接口详情
+
+### 请求地址
+/i/UserApp/addAppUser
+
+### 请求类型
+POST/GET
+
+### 请求参数
+| 参数名 | 类型 | 必填 | 描述 | 默认值 | 参考值 |
+| --- | :---: | :---: | --- | --- | --- |
+| password | String | 是 | 用户密码 | - | jsi12 |
+| userTele | String | 是 | 用户手机号 | - | 18625278292 |
+| nickname | String | 是 | 用户昵称 | - | badsy |
+
+### 返回正确JSON示例
+```javascript
+{
+    "status": 1001,
+    "message": "注册成功",
+    "success": true
+}
+```
+### 返回错误JSON示例
+```javascript
+{
+    "success": false,
+    "code": 3001,
+    "message": "手机号和密码不能为空"
+}
+```
+```javascript
+{
+    "success": false,
+    "code": 3001,
+    "message": "用户手机号已存在"
+}
+```
+
+### 备注说明
+无
+
+### 修改日志
+- 【2018-10-14】  
+   新增个人用户注册接口
