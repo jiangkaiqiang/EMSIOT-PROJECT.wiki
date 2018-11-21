@@ -191,6 +191,8 @@ POST
             "indentity_card_pic": "http://42.121.130.177:8080/data/picture/elect/indCardPic/indCardPic111111_1526200690365.jpg",
             "record_pic": "http://42.121.130.177:8080/data/picture/elect/recordPic/recordPic111111_1526200690505.jpg",
             "install_card_pic": "http://42.121.130.177:8080/data/picture/elect/installCardPic/installCardPic111111_1526200690630.jpg",
+            "insur_pic": "http://42.121.130.177:8080/data/picture/elect/installCardPic/insurPic111111_1526200690630.jpg",
+            "tele_fee_pic": "http://42.121.130.177:8080/data/picture/elect/installCardPic/teleFeePic111111_1526200690630.jpg",
             "owner_tele": "18512622322",
             "owner_name": "沈先生",
             "owner_address": "江西www",
