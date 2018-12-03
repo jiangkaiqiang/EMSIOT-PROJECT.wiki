@@ -70,7 +70,9 @@ GET
         "user_name": "user1",
         "password": "********",
         "user_tele": "18616527189",
-        "login_time": "Jun 7, 2018 11:55:39 AM"
+        "login_time": "Jun 7, 2018 11:55:39 AM",
+        "electCount": 3,
+        "alarnCount": 1,
     }
 }
 ```
@@ -89,6 +91,9 @@ GET
 ### 修改日志
 - 【2018-05-22】  
    新增查询个人用户状态接口
+
+- 【2018-12-03】  
+   新增字段：我的车辆数：electCount,我的报警车数：alarnCount
 
 ## 接口简介
 3.个人用户注销接口
