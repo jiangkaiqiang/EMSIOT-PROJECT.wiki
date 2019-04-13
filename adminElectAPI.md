@@ -458,3 +458,119 @@ GET
 - 【2018-06-06】  
    新增查询已备案车辆数量接口
 
+## 接口简介
+8.根据车辆的防盗芯片编号返回车辆的车牌号
+
+## 接口详情
+
+### 请求地址
+/i/electSysUserApp/findPlateNumByGuaCardNum
+
+### 请求类型
+GET
+
+### 请求参数
+| 参数名 | 类型 | 必填 | 描述 | 默认值 | 参考值 |
+| --- | :---: | :---: | --- | --- | --- |
+| token | String | 是 | token | - | f5e725c9eeb1b4fa659f4fefc5f4bc91db58f132 |
+| guaCardNum | Integer | 是 | 防盗芯片编号 | - | 2515435 |
+
+### 返回正确JSON示例
+```javascript
+{
+"success": true,
+"code": 1001,
+"message": "查询成功",
+"data": "13"  //车牌号
+}
+```
+### 返回错误JSON示例
+```javascript
+{
+"success": false,
+"code": 4001,
+"message": "登录失效，请先登录"
+}
+```
+
+### 备注说明
+无
+
+### 修改日志
+- 【2019-04-13】
+新增根据车辆的防盗芯片编号返回车辆的车牌号接口，为手持机提供服务
+
+## 接口简介
+9.跟用户的token获取用户所在的区域，并获取到该区域内所有的黑名单车辆
+
+## 接口详情
+
+### 请求地址
+/i/electSysUserApp/findBlackElectsByToken
+
+### 请求类型
+GET
+
+### 请求参数
+| 参数名 | 类型 | 必填 | 描述 | 默认值 | 参考值 |
+| --- | :---: | :---: | --- | --- | --- |
+| token | String | 是 | token | - | f5e725c9eeb1b4fa659f4fefc5f4bc91db58f132 |
+
+### 返回正确JSON示例
+```javascript
+{
+"success": true,
+"code": 1001,
+"message": "查询成功",
+"data": [
+{
+"elect_id": 1383, //车辆id
+"gua_card_num": 2515435, //防盗芯片编号
+"plate_num": "13", //车牌号
+"pro_id": 320000,
+"city_id": 320700,
+"area_id": 320723,
+"elect_type": 2,
+"insur_detail": 1,
+"owner_tele": "13", //车主手机号
+"owner_name": "13", //车主姓名
+"owner_id": "13", //车主身份证号
+"recorder_id": 72,
+"recorder_time": "2019-03-27 13:09:10.0",
+"elect_state": 2
+},
+{
+"elect_id": 1384,
+"gua_card_num": 127944,
+"plate_num": "aa",
+"pro_id": 320000,
+"city_id": 320700,
+"area_id": 320723,
+"elect_type": 2,
+"insur_detail": 2,
+"owner_tele": "1",
+"owner_name": "test130140",
+"owner_id": "1",
+"recorder_id": 72,
+"recorder_time": "2019-04-11 21:41:24.0",
+"elect_state": 2
+}
+]
+}
+```
+### 返回错误JSON示例
+```javascript
+{
+"success": false,
+"code": 4001,
+"message": "登录失效，请先登录"
+}
+```
+
+### 备注说明
+无
+
+### 修改日志
+- 【2019-04-13】
+新增跟用户的token获取用户所在的区域，并获取到该区域内所有的黑名单车辆接口，为手持机提供服务
+
