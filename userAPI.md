@@ -15,7 +15,7 @@ POST
 ### 请求参数
 | 参数名 | 类型 | 必填 | 描述 | 默认值 | 参考值 |
 | --- | :---: | :---: | --- | --- | --- |
-| appUserName | String | 是 | 个人用户账户 | - | user1 |
+| appUserName | String | 是 | 个人用户账户（用户名或手机号） | - | user1 |
 | password | String | 是 | 个人用户密码 | - | 123 |
 
 ### 返回正确JSON示例
@@ -152,6 +152,7 @@ POST
 | --- | :---: | :---: | --- | --- | --- |
 | appUserID | Integer | 是 | 个人用户id | - | 1 |
 | password | String | 是 | 修改之后的个人用户密码 | - | 1234 |
+| oldPassword | String | 是 | 修改之前的个人用户密码 | - | 1234 |
 | token | String | 是 | token | - | 59af6adac8ea8c84b2bb1df61f13ffa34884c8bb |
 
 ### 返回正确JSON示例
@@ -168,6 +169,16 @@ POST
     "success": false,
     "code": 4001,
     "message": "登录失效，请先登录"
+}
+{
+"status": 3001,
+"message": "旧密码不能为空",
+"success": false
+}
+{
+"status": 3001,
+"message": "旧密码输入错误",
+"success": false
 }
 ```
 
