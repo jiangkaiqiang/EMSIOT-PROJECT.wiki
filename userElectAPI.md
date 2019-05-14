@@ -262,7 +262,11 @@ GET
             "owner_id": "38121228891922",
             "recorder_id": 11,
             "recorder_time": "2018-05-13 16:38:49.0",
-            "elect_state": 2
+            "elect_state": 2,
+            "lock_status":0,//锁定状态（0、未锁定，1、锁定）
+            "lock_address":"",//锁定前的基站地址
+            "lock_station":"",//锁定前经过的基站名
+            "lock_time":""//锁定时间
         },
         {
             "elect_id": 1060,
@@ -289,7 +293,11 @@ GET
             "owner_id": "38121228891922",
             "recorder_id": 11,
             "recorder_time": "2018-05-13 16:38:10.0",
-            "elect_state": 2
+            "elect_state": 2,
+            "lock_status":0,//锁定状态（0、未锁定，1、锁定）
+            "lock_address":"",//锁定前的基站地址
+            "lock_station":"",//锁定前经过的基站名
+            "lock_time":""//锁定时间
         }
     ]
 }
@@ -460,3 +468,55 @@ GET
 - 【2018-07-14】  
    新增删除、取消报警接口
 
+
+## 接口简介
+8.修改布防状态（未上线）
+
+## 接口详情
+
+### 请求地址
+/i/electUserApp/lockMyElect
+
+### 请求类型
+GET
+
+### 请求参数
+| 参数名 | 类型 | 必填 | 描述 | 默认值 | 参考值 |
+| --- | :---: | :---: | --- | --- | --- |
+| token | String | 是 |token | - | bf0e32aceb5b16bd495ff1bc5c9a792077f45598 |
+| plateNum | String | 是 |车牌号 | - | FMC2192 |
+| lockStatus | Integer | 是 |修改状态 | - | 1（0、未锁定，1、锁定） |
+
+### 返回正确JSON示例
+```javascript
+{
+    "success": true,
+    "code": 1001,
+    "message": "修改成功"
+}
+```
+
+### 返回错误JSON示例
+```javascript
+{
+    "success": false,
+    "code": 4001,
+    "message": "登录失效，请先登录"
+}
+{
+    "success": false,
+    "code": 3001,
+    "message": "该车牌号不存在！"
+}
+{
+    "success": false,
+    "code": 2001,
+    "message": "该车牌号未经过任何基站,无法锁定！"
+}
+```
+### 备注说明
+无
+
+### 修改日志
+- 【2019-05-14】  
+   修改布防状态 接口
