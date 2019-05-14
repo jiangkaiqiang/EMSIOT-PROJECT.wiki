@@ -262,7 +262,11 @@ GET
             "owner_id": "38121228891922",
             "recorder_id": 11,
             "recorder_time": "2018-05-13 16:38:49.0",
-            "elect_state": 2
+            "elect_state": 2,
+            "lock_status":0,//锁定状态（0、未锁定，1、锁定）
+            "lock_address":"",//锁定前的基站地址
+            "lock_station":"",//锁定前经过的基站名
+            "lock_time":""//锁定时间
         },
         {
             "elect_id": 1060,
@@ -289,7 +293,11 @@ GET
             "owner_id": "38121228891922",
             "recorder_id": 11,
             "recorder_time": "2018-05-13 16:38:10.0",
-            "elect_state": 2
+            "elect_state": 2,
+            "lock_status":0,//锁定状态（0、未锁定，1、锁定）
+            "lock_address":"",//锁定前的基站地址
+            "lock_station":"",//锁定前经过的基站名
+            "lock_time":""//锁定时间
         }
     ]
 }
