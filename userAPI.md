@@ -191,7 +191,7 @@ POST
    
    
 ## 接口简介
-5.获取短信验证码接口
+5.获取注册短信验证码接口
 
 ## 接口详情
 
@@ -235,7 +235,7 @@ POST/GET
 
 ### 修改日志
 - 【2018-10-14】  
-   新增个人用户发送手机验证码接口
+   新增个人用户发送注册手机验证码接口
  
 
 ## 接口简介
@@ -327,3 +327,160 @@ POST/GET
 ### 修改日志
 - 【2018-10-14】  
    新增个人用户注册接口
+
+## 接口简介
+8.个人用户注册包含验证码
+
+## 接口详情
+
+### 请求地址
+/i/UserApp/addAppUserWithSignUpCode
+
+### 请求类型
+POST/GET
+
+### 请求参数
+| 参数名 | 类型 | 必填 | 描述 | 默认值 | 参考值 |
+| --- | :---: | :---: | --- | --- | --- |
+| password | String | 是 | 用户密码 | - | jsi12 |
+| userTele | String | 是 | 用户手机号 | - | 18625278292 |
+| nickname | String | 是 | 用户昵称 | - | badsy |
+| signUpCode | String | 是 | 注册验证码 | - | SHSH |
+
+### 返回正确JSON示例
+```javascript
+{
+"status": 1001,
+"message": "注册成功",
+"success": true
+}
+```
+### 返回错误JSON示例
+```javascript
+{
+"success": false,
+"code": 3001,
+"message": "手机号和密码不能为空"
+}
+```
+```javascript
+{
+"success": false,
+"code": 3001,
+"message": "用户手机号已存在"
+}
+```
+```javascript
+{
+"success": false,
+"code": 3001,
+"message": "验证码输入错误"
+}
+```
+### 备注说明
+无
+
+### 修改日志
+- 【2019-05-20】
+新增个人用户注册接口包含验证码
+
+## 接口简介
+9.获取登录短信验证码接口
+
+## 接口详情
+
+### 请求地址
+/i/UserApp/sendLoginCode
+
+### 请求类型
+POST/GET
+
+### 请求参数
+| 参数名 | 类型 | 必填 | 描述 | 默认值 | 参考值 |
+| --- | :---: | :---: | --- | --- | --- |
+| telephone | String | 是 | 用户手机号 | - | 18516245109 |
+
+### 返回正确JSON示例
+```javascript
+{
+"status": 1001,
+"message": "验证码已发送，请查收！",
+"success": true
+}
+```
+### 返回错误JSON示例
+```javascript
+{
+"success": false,
+"code": 3001,
+"message": "请输入手机号"
+}
+```
+```javascript
+{
+"success": false,
+"code": 3001,
+"message": "获取验证码失败"
+}
+```
+
+### 备注说明
+无
+
+### 修改日志
+- 【2019-05-20】
+新增个人用户发送登录手机验证码接口
+
+## 接口简介
+10.个人登录接口包含验证码
+
+## 接口详情
+### 请求地址
+/i/UserApp/loginWithLoginCode
+
+### 请求类型
+POST
+
+### 请求参数
+| 参数名 | 类型 | 必填 | 描述 | 默认值 | 参考值 |
+| --- | :---: | :---: | --- | --- | --- |
+| appUserName | String | 是 | 个人用户账户（用户名或手机号） | - | user1 |
+| loginCode | String | 是 | 登录验证码 | - | 1234 |
+
+### 返回正确JSON示例
+```javascript
+{
+"success": true,
+"code": 1001,
+"message": "登录成功",
+"data": "59af6adac8ea8c84b2bb1df61f13ffa34884c8bb"
+}
+```
+### 返回错误JSON示例
+```javascript
+{
+"success": false,
+"code": 3001,
+"message": "用户名不能为空"
+}
+```
+```javascript
+{
+"success": false,
+"code": 3001,
+"message": "验证码输入错误"
+}
+```
+```javascript
+{
+"success": false,
+"code": 3001,
+"message": "该用户不存在请先注册"
+}
+```
+### 备注说明
+无
+
+### 修改日志
+- 【2019-05-20】
+新增个人用户登录接口包含验证码
