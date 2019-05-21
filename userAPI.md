@@ -484,3 +484,106 @@ POST
 ### 修改日志
 - 【2019-05-20】
 新增个人用户登录接口包含验证码
+
+## 接口简介
+10.获取找回密码短信验证码接口
+
+## 接口详情
+
+### 请求地址
+/i/UserApp/sendFindPasswordCode
+
+### 请求类型
+POST/GET
+
+### 请求参数
+| 参数名 | 类型 | 必填 | 描述 | 默认值 | 参考值 |
+| --- | :---: | :---: | --- | --- | --- |
+| telephone | String | 是 | 用户手机号 | - | 18516245109 |
+
+### 返回正确JSON示例
+```javascript
+{
+"status": 1001,
+"message": "验证码已发送，请查收！",
+"success": true
+}
+```
+### 返回错误JSON示例
+```javascript
+{
+"success": false,
+"code": 3001,
+"message": "请输入手机号"
+}
+```
+```javascript
+{
+"success": false,
+"code": 3001,
+"message": "获取验证码失败"
+}
+```
+
+### 备注说明
+无
+
+### 修改日志
+- 【2019-05-21】
+新增个人用户获取找回密码短信验证码接口
+
+## 接口简介
+11.个人用户找回密码
+
+## 接口详情
+
+### 请求地址
+/i/UserApp/findPasswordWithfindPasswordCode
+
+### 请求类型
+POST/GET
+
+### 请求参数
+| 参数名 | 类型 | 必填 | 描述 | 默认值 | 参考值 |
+| --- | :---: | :---: | --- | --- | --- |
+| password | String | 是 | 用户密码 | - | jsi12 |
+| userTele | String | 是 | 用户手机号 | - | 18625278292 |
+| findPasswordCode | String | 是 | 找回密码验证码 | - | bads |
+| appUserID | Integer | 是 | 用户id | - | 12 |
+
+### 返回正确JSON示例
+```javascript
+{
+"status": 1001,
+"message": "设置成功",
+"success": true
+}
+```
+### 返回错误JSON示例
+```javascript
+{
+"success": false,
+"code": 3001,
+"message": "手机号和密码不能为空"
+}
+```
+```javascript
+{
+"success": false,
+"code": 3001,
+"message": "用户id不能为空"
+}
+```
+```javascript
+{
+"success": false,
+"code": 3001,
+"message": "验证码输入错误"
+}
+```
+### 备注说明
+无
+
+### 修改日志
+- 【2019-05-20】
+新增个人用户找回密码接口
