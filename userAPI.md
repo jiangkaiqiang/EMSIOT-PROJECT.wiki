@@ -253,6 +253,7 @@ POST/GET
 | 参数名 | 类型 | 必填 | 描述 | 默认值 | 参考值 |
 | --- | :---: | :---: | --- | --- | --- |
 | signUpCode | String | 是 | 获取到的手机验证码 | - | 28392 |
+| telephone | String | 是 | 手机号 | - | 18672131238 |
 
 ### 返回正确JSON示例
 ```javascript
@@ -446,6 +447,7 @@ POST
 | --- | :---: | :---: | --- | --- | --- |
 | appUserName | String | 是 | 个人用户账户（用户名或手机号） | - | user1 |
 | loginCode | String | 是 | 登录验证码 | - | 1234 |
+| telephone | String | 是 | 手机号 | - | 18672131238 |
 
 ### 返回正确JSON示例
 ```javascript
