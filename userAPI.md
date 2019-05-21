@@ -551,7 +551,6 @@ POST/GET
 | password | String | 是 | 用户密码 | - | jsi12 |
 | userTele | String | 是 | 用户手机号 | - | 18625278292 |
 | findPasswordCode | String | 是 | 找回密码验证码 | - | bads |
-| appUserID | Integer | 是 | 用户id | - | 12 |
 
 ### 返回正确JSON示例
 ```javascript
