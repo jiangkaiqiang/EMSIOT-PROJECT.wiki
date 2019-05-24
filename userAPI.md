@@ -347,6 +347,7 @@ POST/GET
 | userTele | String | 是 | 用户手机号 | - | 18625278292 |
 | nickname | String | 是 | 用户昵称 | - | badsy |
 | signUpCode | String | 是 | 注册验证码 | - | SHSH |
+| source | Integer | 是 | 注册来源（1：IOS，2：Android，3：小程序） | - | 1 |
 
 ### 返回正确JSON示例
 ```javascript
@@ -588,3 +589,66 @@ POST/GET
 ### 修改日志
 - 【2019-05-20】
 新增个人用户找回密码接口
+
+## 接口简介
+11.个人用户找回密码
+
+## 接口详情
+
+### 请求地址
+/i/UserApp/changeArea
+
+### 请求类型
+POST/GET
+
+### 请求参数
+| 参数名 | 类型 | 必填 | 描述 | 默认值 | 参考值 |
+| --- | :---: | :---: | --- | --- | --- |
+| proId | Integer | 是 | 省ID | - | 370000 |
+| cityId | Integer | 是 | 市ID | - | 370700 |
+| areaId | Integer | 是 | 区ID | - | 370702 |
+| token | String | 是 | token | - | bf0e32aceb5b16bd495ff1bc5c9a792077f45598 |
+
+### 返回正确JSON示例
+```javascript
+{
+"status": 1001,
+"message": "修改成功",
+"success": true
+}
+```
+### 返回错误JSON示例
+```javascript
+{
+"success": false,
+"code": 3001,
+"message": "所属省不能为空"
+}
+```
+```javascript
+{
+"success": false,
+"code": 3001,
+"message": "所属市不能为空"
+}
+```
+```javascript
+{
+"success": false,
+"code": 3001,
+"message": "所属区/县不能为空"
+}
+```
+```javascript
+{
+"success": false,
+"code": 3001,
+"message": "用户不存在"
+}
+```
+### 备注说明
+无
+
+### 修改日志
+- 【2019-05-20】
+修改个人用户所在区域接口
