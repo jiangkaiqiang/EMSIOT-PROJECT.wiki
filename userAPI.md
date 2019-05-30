@@ -73,6 +73,7 @@ GET
         "login_time": "Jun 7, 2018 11:55:39 AM",
         "electCount": 3,
         "alarnCount": 1,
+        "haveAddress": false,//是否有选择地址
     }
 }
 ```
