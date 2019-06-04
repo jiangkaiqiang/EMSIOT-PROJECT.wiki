@@ -74,6 +74,9 @@ GET
         "electCount": 3,
         "alarnCount": 1,
         "haveAddress": false,//是否有选择地址
+        "area_name": "东城区",//haveAddress等于true时，就有省市区
+        "pro_name": "北京市",
+        "city_name": "市辖区",
     }
 }
 ```
