@@ -525,3 +525,86 @@ GET
 ### 修改日志
 - 【2019-05-14】  
    修改布防状态 接口
+
+
+## 接口简介
+9.查询布防记录
+
+## 接口详情
+
+### 请求地址
+/i/electUserApp/lockMyElectTrack
+
+### 请求类型
+GET
+
+### 请求参数
+| 参数名 | 类型 | 必填 | 描述 | 默认值 | 参考值 |
+| --- | :---: | :---: | --- | --- | --- |
+| token | String | 是 |token | - | bf0e32aceb5b16bd495ff1bc5c9a792077f45598 |
+| plateNum | String | 是 |车牌号 | - | FMC2192 |
+| lockTime | String | 是 |布防时间 | - | 2019-06-12 14:14:54 |
+
+### 返回正确JSON示例
+```javascript
+{
+  "success": true,
+  "code": 1001,
+  "message": "查询成功",
+  "data": [
+    {
+      "plateNum": "京74186",
+      "lockTime": "2019-06-12 14:14:54",
+      "station": [
+        {
+          "station_phy_num": 28973,
+          "station_name": "团结大街美好家园购物中心",
+          "longitude": "98.592623",
+          "latitude": "24.446866",
+          "station_address": "云南省,德宏傣族景颇族自治州,芒市, 团结大街,114号"
+        },
+        {
+          "station_phy_num": 28992,
+          "station_name": "德宏州老公安局",
+          "longitude": "98.5881",
+          "latitude": "24.452026",
+          "station_address": "云南省,德宏傣族景颇族自治州,芒市, 芒市大街,32号"
+        },
+        {
+          "station_phy_num": 28950,
+          "station_name": "团结大街南马路",
+          "longitude": "98.593719",
+          "latitude": "24.448786",
+          "station_address": "云南省,德宏傣族景颇族自治州,芒市, 团结大街,73"
+        }
+      ]
+    }
+  ]
+}
+```
+
+### 返回错误JSON示例
+```javascript
+{
+    "success": false,
+    "code": 4001,
+    "message": "登录失效，请先登录"
+}
+{
+    "success": false,
+    "code": 3001,
+    "message": "该车牌号不存在！"
+}
+{
+    "success": false,
+    "code": 3001,
+    "message": "该车牌号未经过任何基站！"
+}
+
+```
+### 备注说明
+无
+
+### 修改日志
+- 【2019-05-14】  
+   查询布防记录 接口
