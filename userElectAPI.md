@@ -555,27 +555,36 @@ GET
     {
       "plateNum": "京74186",
       "lockTime": "2019-06-12 14:14:54",
-      "station": [
+      "traceStation": [
         {
-          "station_phy_num": 28973,
-          "station_name": "团结大街美好家园购物中心",
-          "longitude": "98.592623",
-          "latitude": "24.446866",
-          "station_address": "云南省,德宏傣族景颇族自治州,芒市, 团结大街,114号"
+          "crossTime": "2019-06-12 14:15:08",
+          "station": {
+            "station_phy_num": 28973,
+            "station_name": "团结大街美好家园购物中心",
+            "longitude": "98.592623",
+            "latitude": "24.446866",
+            "station_address": "云南省,德宏傣族景颇族自治州,芒市, 团结大街,114号"
+          }
         },
         {
-          "station_phy_num": 28992,
-          "station_name": "德宏州老公安局",
-          "longitude": "98.5881",
-          "latitude": "24.452026",
-          "station_address": "云南省,德宏傣族景颇族自治州,芒市, 芒市大街,32号"
+          "crossTime": "2019-06-12 14:16:31",
+          "station": {
+            "station_phy_num": 28992,
+            "station_name": "德宏州老公安局",
+            "longitude": "98.5881",
+            "latitude": "24.452026",
+            "station_address": "云南省,德宏傣族景颇族自治州,芒市, 芒市大街,32号"
+          }
         },
         {
-          "station_phy_num": 28950,
-          "station_name": "团结大街南马路",
-          "longitude": "98.593719",
-          "latitude": "24.448786",
-          "station_address": "云南省,德宏傣族景颇族自治州,芒市, 团结大街,73"
+          "crossTime": "2019-06-12 14:17:20",
+          "station": {
+            "station_phy_num": 28950,
+            "station_name": "团结大街南马路",
+            "longitude": "98.593719",
+            "latitude": "24.448786",
+            "station_address": "云南省,德宏傣族景颇族自治州,芒市, 团结大街,73"
+          }
         }
       ]
     }
