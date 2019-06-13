@@ -574,3 +574,282 @@ GET
 - 【2019-04-13】
 新增跟用户的token获取用户所在的区域，并获取到该区域内所有的黑名单车辆接口，为手持机提供服务
 
+## 接口简介
+10.跟用户的token获取用户所在的区域，并获取到该区域内的登记车辆统计图表数据
+
+## 接口详情
+
+### 请求地址
+/i/electSysUserApp/findElectDateCount
+
+### 请求类型
+GET
+
+### 请求参数
+| 参数名 | 类型 | 必填 | 描述 | 默认值 | 参考值 |
+| --- | :---: | :---: | --- | --- | --- |
+| token | String | 是 | token | - | f5e725c9eeb1b4fa659f4fefc5f4bc91db58f132 |
+| type | Integer | 是 | type：0、日（当天按小时，默认）1、周 （本周一至今天）2、月（本月一号至今天）3、总（每天的）| - | 1 |
+
+### 返回正确JSON示例
+```javascript
+{
+  "success": true,
+  "code": 1001,
+  "message": "查询成功",
+  "data": [
+    {
+      "dateKey": "2019-06-10",
+      "dateValue": 0
+    },
+    {
+      "dateKey": "2019-06-11",
+      "dateValue": 0
+    },
+    {
+      "dateKey": "2019-06-12",
+      "dateValue": 0
+    },
+    {
+      "dateKey": "2019-06-13",
+      "dateValue": 0
+    }
+  ]
+}
+// 如果type=0
+{
+  "success": true,
+  "code": 1001,
+  "message": "查询成功",
+  "data": [
+    {
+      "dateKey": "10:00",
+      "dateValue": 1
+    }
+}
+```
+### 返回错误JSON示例
+```javascript
+{
+"success": false,
+"code": 4001,
+"message": "登录失效，请先登录"
+}
+```
+
+### 备注说明
+无
+
+### 修改日志
+- 【2019-06-13】
+新增跟用户的token获取用户所在的区域，并获取到该区域内的登记车辆统计图表数据，为手持机提供服务
+
+
+## 接口简介
+11.跟用户的token获取用户所在的区域，并获取到该区域内的丢失车辆报警统计（近7天）图表数据
+
+## 接口详情
+
+### 请求地址
+/i/electSysUserApp/findMissingVehicleAlarmCount
+
+### 请求类型
+GET
+
+### 请求参数
+| 参数名 | 类型 | 必填 | 描述 | 默认值 | 参考值 |
+| --- | :---: | :---: | --- | --- | --- |
+| token | String | 是 | token | - | f5e725c9eeb1b4fa659f4fefc5f4bc91db58f132 |
+
+### 返回正确JSON示例
+```javascript
+{
+  "success": true,
+  "code": 1001,
+  "message": "查询成功",
+  "data": [
+    {
+      "dateKey": "2019-06-07",
+      "dateValue": 0
+    },
+    {
+      "dateKey": "2019-06-08",
+      "dateValue": 0
+    },
+    {
+      "dateKey": "2019-06-09",
+      "dateValue": 0
+    },
+    {
+      "dateKey": "2019-06-10",
+      "dateValue": 0
+    },
+    {
+      "dateKey": "2019-06-11",
+      "dateValue": 0
+    },
+    {
+      "dateKey": "2019-06-12",
+      "dateValue": 0
+    },
+    {
+      "dateKey": "2019-06-13",
+      "dateValue": 0
+    }
+  ]
+}
+```
+### 返回错误JSON示例
+```javascript
+{
+"success": false,
+"code": 4001,
+"message": "登录失效，请先登录"
+}
+```
+
+### 备注说明
+无
+
+### 修改日志
+- 【2019-06-13】
+新增跟用户的token获取用户所在的区域，并获取到该区域内的丢失车辆报警统计（近7天）图表数据，为手持机提供服务
+
+
+## 接口简介
+12.跟用户的token获取用户所在的区域，并获取到该区域内的基站数和在线离线的数量统计
+
+## 接口详情
+
+### 请求地址
+/i/electSysUserApp/findStationCount
+
+### 请求类型
+GET
+
+### 请求参数
+| 参数名 | 类型 | 必填 | 描述 | 默认值 | 参考值 |
+| --- | :---: | :---: | --- | --- | --- |
+| token | String | 是 | token | - | f5e725c9eeb1b4fa659f4fefc5f4bc91db58f132 |
+
+### 返回正确JSON示例
+```javascript
+{
+  "success": true,
+  "code": 1001,
+  "message": "查询成功",
+  "data": {
+    "stationSum": 50,//总
+    "stationOnLineSum": 49,//在线
+    "stationOffLineSum": 1//离线
+  }
+}
+```
+### 返回错误JSON示例
+```javascript
+{
+"success": false,
+"code": 4001,
+"message": "登录失效，请先登录"
+}
+```
+
+### 备注说明
+无
+
+### 修改日志
+- 【2019-06-13】
+新增跟用户的token获取用户所在的区域，并获取到该区域内的基站数和在线离线的数量统计，为手持机提供服务
+
+
+## 接口简介
+13.跟用户的token获取用户所在的区域，并获取到该区域内的黑名单数和未处理与已处理的数量统计
+
+## 接口详情
+
+### 请求地址
+/i/electSysUserApp/findAlarmCount
+
+### 请求类型
+GET
+
+### 请求参数
+| 参数名 | 类型 | 必填 | 描述 | 默认值 | 参考值 |
+| --- | :---: | :---: | --- | --- | --- |
+| token | String | 是 | token | - | f5e725c9eeb1b4fa659f4fefc5f4bc91db58f132 |
+
+### 返回正确JSON示例
+```javascript
+{
+  "success": true,
+  "code": 1001,
+  "message": "查询成功",
+  "data": {
+    "electBlacklistSum": 0,//黑名单数
+    "untreatedBlacklistSum": 0,//未处理
+    "processedBlacklistSum": 0//已处理
+  }
+}
+```
+### 返回错误JSON示例
+```javascript
+{
+"success": false,
+"code": 4001,
+"message": "登录失效，请先登录"
+}
+```
+
+### 备注说明
+无
+
+### 修改日志
+- 【2019-06-13】
+新增跟用户的token获取用户所在的区域，并获取到该区域内的黑名单数和未处理与已处理的数量统计，为手持机提供服务
+
+
+## 接口简介
+14.跟用户的token获取用户所在的区域，并获取到该区域内的查询已备案车辆的数量以及其他三种统计值
+
+## 接口详情
+
+### 请求地址
+/i/electSysUserApp/findElectsCount
+
+### 请求类型
+GET
+
+### 请求参数
+| 参数名 | 类型 | 必填 | 描述 | 默认值 | 参考值 |
+| --- | :---: | :---: | --- | --- | --- |
+| token | String | 是 | token | - | f5e725c9eeb1b4fa659f4fefc5f4bc91db58f132 |
+
+### 返回正确JSON示例
+```javascript
+{
+  "success": true,
+  "code": 1001,
+  "message": "查询成功",
+  "data": {
+    "electRegisterSum": 6,//登记车辆数
+    "electAlarmSum": 0,//报警总数
+    "electBlacklistSum": 0,//黑名单数
+    "electOnLineSum": 1//今天活动车辆数
+  }
+}
+```
+### 返回错误JSON示例
+```javascript
+{
+"success": false,
+"code": 4001,
+"message": "登录失效，请先登录"
+}
+```
+
+### 备注说明
+无
+
+### 修改日志
+- 【2019-06-13】
+新增跟用户的token获取用户所在的区域，并获取到该区域内的查询已备案车辆的数量以及其他三种统计值，为手持机提供服务
