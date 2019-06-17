@@ -303,3 +303,51 @@ GET
 ### 修改日志
 - 【2018-05-22】  
    新增锁定管理员位置接口
+
+## 接口简介
+5.获取当前管理员的省市区
+
+## 接口详情
+
+### 请求地址
+/i/cityApp/findCityByUser
+
+### 请求类型
+GET
+
+### 请求参数
+| 参数名 | 类型 | 必填 | 描述 | 默认值 | 参考值 |
+| --- | :---: | :---: | --- | --- | --- |
+| token | String | 是 | token | - | 752f83260d86de91af8d26aaf2c96e3d9d2a1a1d |
+
+### 返回正确JSON示例
+```javascript
+{
+  "success": true,
+  "code": 1001,
+  "message": "查询成功",
+  "data": {
+    "provinceId": 530000,
+    "provinceName": "云南省",
+    "cityId": 533100,
+    "cityName": "德宏傣族景颇族自治州",
+    "areaId": 533103,
+    "areaName": "芒市"
+  }
+}
+```
+### 返回错误JSON示例
+```javascript
+{
+    "success": false,
+    "code": 4001,
+    "message": "登录失效，请先登录"
+}
+```
+
+### 备注说明
+根据管理员的token直接定位该管理员所属的省市区
+
+### 修改日志
+- 【2018-05-22】  
+   新增获取当前管理员的省市区
