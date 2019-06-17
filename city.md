@@ -318,7 +318,7 @@ GET
 ### 请求参数
 | 参数名 | 类型 | 必填 | 描述 | 默认值 | 参考值 |
 | --- | :---: | :---: | --- | --- | --- |
-| token | String | 是 | token | - | 752f83260d86de91af8d26aaf2c96e3d9d2a1a1d |
+| token | String | 是 | token | - | 653f53e3e5258bab4eb52072d7eb1d4e173cec0e |
 
 ### 返回正确JSON示例
 ```javascript
