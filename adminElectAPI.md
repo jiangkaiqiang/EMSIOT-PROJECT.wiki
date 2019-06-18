@@ -853,3 +853,216 @@ GET
 ### 修改日志
 - 【2019-06-13】
 新增跟用户的token获取用户所在的区域，并获取到该区域内的查询已备案车辆的数量以及其他三种统计值，为手持机提供服务
+
+
+
+## 接口简介
+15.跟用户的token获取用户所在的区域，获取该用户下的车辆的报警次数列表
+
+## 接口详情
+
+### 请求地址
+/i/electSysUserApp/findElectAlarmList
+
+### 请求类型
+GET
+
+### 请求参数
+| 参数名 | 类型 | 必填 | 描述 | 默认值 | 参考值 |
+| --- | :---: | :---: | --- | --- | --- |
+| token | String | 是 | token | - | 0a26f7aa7bbc5a81aede27c10584cfb4feb30395 |
+| pageNum | Integer | 是 | 页码 | - | 1 |
+| pageSize | Integer | 是 | 一页的数量 | - | 10 |
+| plateNum | String | 否 | 车牌号 | - | 京74186 |
+| startTime | String | 否 | 所属开始时间 | - | 2018-11-12 11:11:11 |
+| endTime | String | 否 | 所属结束时间 | - | 2018-11-13 11:11:11 |
+
+### 返回正确JSON示例
+```javascript
+{
+  "success": true,
+  "code": 1001,
+  "message": "查询成功",
+  "data": {
+    "pageNum": 0,
+    "pageSize": 3,
+    "size": 3,
+    "startRow": 1,
+    "endRow": 3,
+    "total": 11,
+    "pages": 4,
+    "list": [
+      {
+        "electAlarm": {
+          "elect_alarm_id": 69511,
+          "alarm_gua_card_num": 130140,
+          "alarm_station_phy_num": 28954,
+          "alarm_time": "2019-06-12 14:18:45.0"
+        },
+        "statioName": "芒市广场一心堂",
+        "statioAddress": "云南省,德宏傣族景颇族自治州,芒市, 阿露窝罗路,18",
+        "ownerTele": "13695654027",
+        "ownerName": "冯六月",
+        "ownerPlateNum": "京74186"
+      },
+      {
+        "electAlarm": {
+          "elect_alarm_id": 69510,
+          "alarm_gua_card_num": 130140,
+          "alarm_station_phy_num": 28992,
+          "alarm_time": "2019-06-12 14:17:54.0"
+        },
+        "statioName": "德宏州老公安局",
+        "statioAddress": "云南省,德宏傣族景颇族自治州,芒市, 芒市大街,32号",
+        "ownerTele": "13695654027",
+        "ownerName": "冯六月",
+        "ownerPlateNum": "京74186"
+      },
+      {
+        "electAlarm": {
+          "elect_alarm_id": 69509,
+          "alarm_gua_card_num": 130140,
+          "alarm_station_phy_num": 28950,
+          "alarm_time": "2019-06-12 14:17:20.0"
+        },
+        "statioName": "团结大街南马路",
+        "statioAddress": "云南省,德宏傣族景颇族自治州,芒市, 团结大街,73",
+        "ownerTele": "13695654027",
+        "ownerName": "冯六月",
+        "ownerPlateNum": "京74186"
+      }
+    ],
+    "firstPage": 1,
+    "prePage": 0,
+    "nextPage": 1,
+    "lastPage": 4,
+    "isFirstPage": false,
+    "isLastPage": false,
+    "hasPreviousPage": false,
+    "hasNextPage": true,
+    "navigatePages": 8,
+    "navigatepageNums": [
+      1,
+      2,
+      3,
+      4
+    ]
+  }
+}
+```
+### 返回错误JSON示例
+```javascript
+{
+"success": false,
+"code": 4001,
+"message": "登录失效，请先登录"
+}
+```
+
+### 备注说明
+无
+
+### 修改日志
+- 【2019-06-13】
+新增跟用户的token获取用户所在的区域，获取该用户下的车辆的报警次数列表，为手持机提供服务
+
+
+## 接口简介
+16.跟用户的token获取用户所在的区域，获取该用户下的车辆的当天在线活跃车辆列表
+
+## 接口详情
+
+### 请求地址
+/i/electSysUserApp/findElectOnLineList
+
+### 请求类型
+GET
+
+### 请求参数
+| 参数名 | 类型 | 必填 | 描述 | 默认值 | 参考值 |
+| --- | :---: | :---: | --- | --- | --- |
+| token | String | 是 | token | - | 0a26f7aa7bbc5a81aede27c10584cfb4feb30395 |
+| pageNum | Integer | 是 | 页码 | - | 1 |
+| pageSize | Integer | 是 | 一页的数量 | - | 10 |
+| plateNum | String | 否 | 车牌号 | - | 京74186 |
+
+
+### 返回正确JSON示例
+```javascript
+{
+    "success": true,
+    "code": 1001,
+    "message": "查询成功",
+    "data": {
+        "pageNum": 0,
+        "pageSize": 10,
+        "size": 1,
+        "startRow": 1,
+        "endRow": 1,
+        "total": 1,
+        "pages": 1,
+        "list": [
+            {
+                "electrombile": {
+                    "elect_id": 1065,
+                    "gua_card_num": 1234,
+                    "plate_num": "皖M57618",
+                    "ve_id_num": "123456",
+                    "elect_brand": "奥迪300",
+                    "buy_date": "2018-05-09",
+                    "elect_color": "红色",
+                    "motor_num": "1324j54_d",
+                    "note": "外地车牌号",
+                    "pro_id": 340000,
+                    "city_id": 340100,
+                    "area_id": 340104,
+                    "elect_type": 4,
+                    "insur_detail": 1,
+                    "elect_pic": "http://42.121.130.177:8080/data/picture/elect/electPic/electPic1234_1526542305075.jpg",
+                    "indentity_card_pic": "http://42.121.130.177:8080/data/picture/elect/indCardPic/indCardPic1234_1526542305359.jpg",
+                    "owner_tele": "13685462102",
+                    "owner_name": "荣",
+                    "owner_address": "安徽合肥",
+                    "owner_id": "312215799810200000",
+                    "recorder_id": 11,
+                    "recorder_time": "2018-05-17 15:31:48.0",
+                    "elect_state": 2,
+                    "lock_status": 0,
+                    "alarm_sms": 0
+                },
+                "provinceName": "安徽省",
+                "cityName": "合肥市",
+                "areaName": "蜀山区",
+                "recordName": "root"
+            }
+        ],
+        "firstPage": 1,
+        "prePage": 0,
+        "nextPage": 1,
+        "lastPage": 1,
+        "isFirstPage": false,
+        "isLastPage": false,
+        "hasPreviousPage": false,
+        "hasNextPage": true,
+        "navigatePages": 8,
+        "navigatepageNums": [
+            1
+        ]
+    }
+}
+```
+### 返回错误JSON示例
+```javascript
+{
+"success": false,
+"code": 4001,
+"message": "登录失效，请先登录"
+}
+```
+
+### 备注说明
+无
+
+### 修改日志
+- 【2019-06-13】
+新增跟用户的token获取用户所在的区域，获取该用户下的车辆的当天在线活跃车辆列表，为手持机提供服务
