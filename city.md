@@ -310,7 +310,7 @@ GET
 ## 接口详情
 
 ### 请求地址
-/i/cityApp/findCityByUser
+/i/cityApp/findCityByUser (管理端)
 
 ### 请求类型
 GET
