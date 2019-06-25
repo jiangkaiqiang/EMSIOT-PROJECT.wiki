@@ -394,20 +394,53 @@ GET
     "message": "查询成功",
     "data": [
         {
-            "black_id": 124,
-            "plate_num": "FMC2192",
-            "case_occur_time": "May 13, 2018 12:00:00 AM",
-            "owner_tele": "18512622322",
-            "owner_name": "沈先生",
-            "pro_id": 360000,
-            "city_id": 360400,
-            "area_id": 360101,
-            "case_address": "江西省九江市市辖区",
-            "case_address_type": "车站",
-            "case_detail": "被盗",
-            "deal_status": 0,
-            "detail_address": "山东省，济南市，历下区，193号"
-        }
+      "blackelect": {
+        "black_id": 305,
+        "plate_num": "jskl638",
+        "owner_tele": "13695654027",
+        "owner_name": "张三",
+        "pro_id": 130000,
+        "city_id": 139000,
+        "area_id": 139002,
+        "case_address": "河北省省直辖县级行政区划辛集市",
+        "case_address_type": "医院",
+        "deal_status": 2,
+        "comfirm_sysuser_name": "mangshi",
+        "deal_sysuser_name": "mangshi",
+        "deal_sysuser_time": "2019-06-05 21:38:58.0"
+      },
+      "electrombile": {
+        "elect_id": 1497,
+        "gua_card_num": 64381,
+        "plate_num": "jskl638",
+        "pro_id": 530000,
+        "city_id": 533100,
+        "area_id": 533103,
+        "elect_type": 2,
+        "insur_detail": 2,
+        "elect_pic": "https://emsiot.oss-cn-hangzhou.aliyuncs.com/picture/electPic/64381_1559740139636.jpg",
+        "record_pic": "https://emsiot.oss-cn-hangzhou.aliyuncs.com/picture/recordPic/64381_1559740139870.jpg",
+        "install_card_pic": "https://emsiot.oss-cn-hangzhou.aliyuncs.com/picture/installCardPic/64381_1559740139901.jpg",
+        "owner_tele": "13695654027",
+        "owner_name": "张三",
+        "owner_address": "安徽省庐江县泥河镇泥河组",
+        "owner_id": "342622198204156474",
+        "recorder_id": 49,
+        "recorder_time": "2019-06-05 21:06:03.0",
+        "elect_state": 1,
+        "insur_pic": "https://emsiot.oss-cn-hangzhou.aliyuncs.com/picture/insurPic/64381_1559740139933.jpg",
+        "tele_fee_pic": "https://emsiot.oss-cn-hangzhou.aliyuncs.com/picture/telefeePic/64381_1559740141573.jpg",
+        "lock_status": 0,
+        "alarm_sms": 0,
+        "owner_id_type": "二代身份证",
+        "owner_sex": "男",
+        "owner_nationality": "汉",
+        "owner_id_issuing_authority": "庐江县公安局",
+        "owner_id_useful_life": "2016.09.27-2036.09.27",
+        "owner_born": "1987年4月15日"
+      }
+    }
+
     ]
 }
 ```
