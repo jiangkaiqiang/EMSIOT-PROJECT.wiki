@@ -894,44 +894,69 @@ GET
     "list": [
       {
         "electAlarm": {
-          "elect_alarm_id": 69511,
-          "alarm_gua_card_num": 130140,
-          "alarm_station_phy_num": 28954,
-          "alarm_time": "2019-06-12 14:18:45.0"
+          "elect_alarm_id": 69512,
+          "alarm_gua_card_num": 2509446,
+          "alarm_station_phy_num": 29113,
+          "alarm_time": "2019-06-19 11:03:58.0"
         },
-        "statioName": "芒市广场一心堂",
-        "statioAddress": "云南省,德宏傣族景颇族自治州,芒市, 阿露窝罗路,18",
-        "ownerTele": "13695654027",
-        "ownerName": "冯六月",
-        "ownerPlateNum": "京74186"
-      },
-      {
-        "electAlarm": {
-          "elect_alarm_id": 69510,
-          "alarm_gua_card_num": 130140,
-          "alarm_station_phy_num": 28992,
-          "alarm_time": "2019-06-12 14:17:54.0"
+        "station": {
+          "station_id": 1243,
+          "station_phy_num": 29113,
+          "station_name": "县政府",
+          "longitude": "119.245021",
+          "latitude": "34.291309",
+          "station_type": "SP-RFS-336-391",
+          "station_status": 0,
+          "install_date": "2019-02-26 00:00:41.0",
+          "stick_num": "123123",
+          "station_address": "江苏省,连云港市,灌云县, 建设西路,",
+          "pro_id": 320000,
+          "city_id": 320700,
+          "area_id": 320723
         },
-        "statioName": "德宏州老公安局",
-        "statioAddress": "云南省,德宏傣族景颇族自治州,芒市, 芒市大街,32号",
-        "ownerTele": "13695654027",
-        "ownerName": "冯六月",
-        "ownerPlateNum": "京74186"
-      },
-      {
-        "electAlarm": {
-          "elect_alarm_id": 69509,
-          "alarm_gua_card_num": 130140,
-          "alarm_station_phy_num": 28950,
-          "alarm_time": "2019-06-12 14:17:20.0"
-        },
-        "statioName": "团结大街南马路",
-        "statioAddress": "云南省,德宏傣族景颇族自治州,芒市, 团结大街,73",
-        "ownerTele": "13695654027",
-        "ownerName": "冯六月",
-        "ownerPlateNum": "京74186"
+        "electrombile": {
+          "elect_id": 1526,
+          "gua_card_num": 2509446,
+          "plate_num": "79435",
+          "ve_id_num": "cbsdk",
+          "elect_brand": "",
+          "buy_date": "2019-06-08",
+          "elect_color": "",
+          "pro_id": 530000,
+          "city_id": 533100,
+          "area_id": 533103,
+          "elect_type": 2,
+          "insur_detail": 2,
+          "elect_pic": "http://emsiot.oss-cn-hangzhou.aliyuncs.com/electPic/B2C250EF-34D0-40D4-8056-E94BE0343E3D.jpg",
+          "indentity_card_pic": "https://emsiot.oss-cn-hangzhou.aliyuncs.com/picture/ownerPic/34112519940816546X_h.jpg",
+          "record_pic": "",
+          "install_card_pic": "",
+          "owner_tele": "13695654027",
+          "owner_name": "毕肖",
+          "owner_address": "安徽省定远县毕桥镇毕加村王仙组18号",
+          "owner_id": "34112519880811634X",
+          "recorder_id": 49,
+          "recorder_time": "2019-06-06 00:13:40.0",
+          "elect_state": 2,
+          "insur_pic": "",
+          "tele_fee_pic": "",
+          "lock_status": 1,
+          "lock_address": "江苏省,连云港市,灌云县, 建设西路,",
+          "lock_station": "县政府",
+          "lock_time": "2019-06-22 10:05:13",
+          "alarm_sms": 0,
+          "owner_id_type": "二代身份证",
+          "owner_sex": "女",
+          "owner_nationality": "汉",
+          "owner_id_issuing_authority": "云南县公安局",
+          "owner_id_useful_life": "2017.10.06-2027.10.06",
+          "owner_born": "1994年8月16日",
+          "provinceName": "云南省",
+          "cityName": "德宏傣族景颇族自治州",
+          "areaName": "芒市"
+        }
       }
-    ],
+      ],
     "firstPage": 1,
     "prePage": 0,
     "nextPage": 1,
