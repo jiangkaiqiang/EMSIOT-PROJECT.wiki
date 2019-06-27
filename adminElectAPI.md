@@ -1009,6 +1009,8 @@ GET
 | token | String | 是 | token | - | 0a26f7aa7bbc5a81aede27c10584cfb4feb30395 |
 | pageNum | Integer | 是 | 页码 | - | 1 |
 | pageSize | Integer | 是 | 一页的数量 | - | 10 |
+| electState | Integer | 否 | 车辆状态：（1：正常；2：黑名单） | - |1 |
+| insurDetail | Integer | 否 | 投保明细（1：投保；2：不投保）） | - | 1 |
 | plateNum | String | 否 | 车牌号 | - | 京74186 |
 
 
