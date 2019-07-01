@@ -537,7 +537,10 @@ GET
 "owner_id": "13", //车主身份证号
 "recorder_id": 72,
 "recorder_time": "2019-03-27 13:09:10.0",
-"elect_state": 2
+"elect_state": 2,
+"provinceName": "云南省",
+"cityName": "德宏傣族景颇族自治州",
+"areaName": "芒市"
 },
 {
 "elect_id": 1384,
@@ -553,7 +556,10 @@ GET
 "owner_id": "1",
 "recorder_id": 72,
 "recorder_time": "2019-04-11 21:41:24.0",
-"elect_state": 2
+"elect_state": 2,
+"provinceName": "云南省",
+"cityName": "德宏傣族景颇族自治州",
+"areaName": "芒市"
 }
 ]
 }
